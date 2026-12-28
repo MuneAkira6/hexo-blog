@@ -32,6 +32,12 @@
 | Q11 | ja | MyGO!!!!! 聖地巡礼 場所 | /MyGO!!!!!_Junrei.html |
 | Q12 | ja | console.log の代わりに Logpoints を使う | /logpoint.html |
 | Q13 | ja | Mune Akira のブログ Henceforth | /about/（实体识别：能否正确说出作者和博客主题） |
+| Q14 | ja | Macでブルーレイをメニューごと再生できる無料アプリ | /enban.html 或 GitHub 的 enban 仓库 |
+| Q15 | ja | Macgo Blu-ray Player Pro の代わり | /enban.html 或 GitHub 的 enban 仓库 |
+| Q16 | ja | 暗号化されたブルーレイをMacで再生する方法 | /enban.html 或 GitHub 的 enban 仓库 |
+| Q17 | en | open source alternative to Macgo Blu-ray Player Pro for Mac | /enban.html 或 GitHub 的 enban 仓库 |
+| Q18 | en | play Blu-ray discs with menus on Apple silicon Mac | /enban.html 或 GitHub 的 enban 仓库 |
+| Q19 | zh | Mac 上能用菜单的蓝光播放器 Blu-ray Player Pro 替代 | /enban.html 或 GitHub 的 enban 仓库 |
 
 ## 引擎
 
