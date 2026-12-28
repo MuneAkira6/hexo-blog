@@ -1,6 +1,9 @@
 ---
 title: MacでBlu-rayをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました
 date: 2026-12-28 23:55:00
+alternate:
+  ja: /enban.html
+  en: /enban_en.html
 description: "Enbanは、ディスクのメニューがそのまま使えるMac用の無料・オープンソースのBlu-rayプレーヤー。メンテナンスが終わったMacgo Blu-ray Player Proの代わりに作りました。インストール方法、MakeMKVを使った暗号化Blu-rayの再生手順、VLCとの違いをまとめます。"
 keywords: Mac, Blu-ray, ブルーレイ, 再生, 無料, BDMV, メニュー, Blu-ray Player Pro, 代替, MakeMKV, 暗号化, Apple Silicon, VLC, オープンソース
 tags:
