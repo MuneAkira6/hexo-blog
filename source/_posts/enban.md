@@ -1,10 +1,10 @@
 ---
-title: MacでBlu-rayをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました
+title: Macでブルーレイをメニューごと再生する無料アプリ「Enban」：Blu-ray Player Proの代わりに作りました
 date: 2026-12-28 23:55:00
 alternate:
   ja: /enban.html
   en: /enban_en.html
-description: "Enbanは、ディスクのメニューがそのまま使えるMac用の無料・オープンソースのBlu-rayプレーヤー。メンテナンスが終わったMacgo Blu-ray Player Proの代わりに作りました。インストール方法、MakeMKVを使った暗号化Blu-rayの再生手順、VLCとの違いをまとめます。"
+description: "Enbanは、ディスクのメニューがそのまま使えるMac用の無料ブルーレイ再生アプリ。メンテナンスが終わったMacgo Blu-ray Player Proの代わりに作ったオープンソースです。MakeMKVで暗号化ディスクを再生する手順と、VLCとの違いも書きました。"
 keywords: Mac, Blu-ray, ブルーレイ, 再生, 無料, BDMV, メニュー, Blu-ray Player Pro, 代替, MakeMKV, 暗号化, Apple Silicon, VLC, オープンソース
 tags:
   - Mac
@@ -14,26 +14,27 @@ categories:
   - Tech
 ---
 
-**Enban** は、ディスクのメニューがそのまま使える Mac 用の Blu-ray プレーヤーです。無料のオープンソース（GPL）で、Apple シリコンの Mac でネイティブに動きます。名前は「円盤」から。
+**Enban** は、ディスクのメニューがそのまま使える Mac 用のブルーレイ再生アプリです。無料のオープンソース（GPL）で、Apple シリコンの Mac でネイティブに動きます。名前は「円盤」から。
 
 これまで Macgo の Blu-ray Player Pro を使っていましたが、もうメンテナンスされていません。なので、オープンソースの代替を作りました。
 
 - ダウンロード: https://github.com/MuneAkira6/enban/releases/latest
 - ソースコードと説明: https://github.com/MuneAkira6/enban/blob/main/README.ja.md
+- English: [Macgo Blu-ray Player Pro Alternative for Apple Silicon Macs](/enban_en.html)
 
-![Enbanで映像を再生している画面。下に再生バーと操作ボタンが並んでいる](/images/enban/player.webp)
+![Mac用ブルーレイ再生アプリEnbanで映像を再生している画面。下に再生バーと操作ボタンが並んでいる](/images/enban/player.webp)
 
 （画面は *Big Buck Bunny* で作ったテスト用ディスク。© 2008 Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)）
 
 ## Blu-ray Player Pro はもう使えないのか
 
-今ある Mac でならまだ動きますが、先は長くありません。2026年12月に確認した時点で公式サイトは消えていました。アプリは Intel 版だけで、Intel アプリ全般を動かす Rosetta は [macOS 27 まで](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment)と Apple が書いています。
+今ある Mac でならまだ動きますが、先は長くありません。2026年12月に確認した時点で公式サイトは消えていて、App Store からもなくなっていました。Homebrew でも、入手できなくなったという理由で[2026年11月2日から無効](https://github.com/Homebrew/homebrew-cask/blob/main/Casks/b/blu-ray-player-pro.rb)になっています。アプリは Intel 版だけで、Intel アプリ全般を動かす Rosetta は [macOS 27 まで](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment)と Apple が書いています。
 
 Enban は画面の配置もショートカットも Blu-ray Player Pro に合わせてあります。コードや画像は使っていません。
 
 ## できること
 
-- ディスクを入れるか、BDMV フォルダを開くと、家のプレーヤーと同じ順番で始まる。注意書き、オープニング、メニュー、本編。
+- ディスクを入れるか、BDMV フォルダを開くと、家のプレーヤーと同じ順番で始まる。注意書き、オープニング、メニュー、本編。ISO は先に Finder でマウントする。
 - メニューはマウスでも矢印キーでも選べる。再生中のポップアップメニューも出る。
 - 途中で閉じても、次に開いたときに続きから見られる。
 - 色は QuickTime Player とほぼ同じ。テスト用の色で比べて、差は255段階のうち1まで。
@@ -45,11 +46,13 @@ Enban は画面の配置もショートカットも Blu-ray Player Pro に合わ
 
 Apple シリコンの Mac と macOS 14 以降が必要です。動作を確認したのは macOS 27 だけです。
 
+macOS にはブルーレイを再生する機能がなく、ブルーレイドライブを内蔵した Mac もないので、ディスクから再生するなら外付けドライブも必要です。BDMV フォルダなら、ドライブなしで再生できます。
+
 1. [Releases](https://github.com/MuneAkira6/enban/releases/latest) から dmg をダウンロードして、「アプリケーション」に入れる。
 2. 一度開く。Apple の公証を受けていないので、macOS に止められます。
 3. 「システム設定」→「プライバシーとセキュリティ」で「このまま開く」を押す（[Apple の説明](https://support.apple.com/ja-jp/guide/mac-help/mh40616/mac)）。
 
-## 暗号化された Blu-ray を Mac で再生するには
+## 暗号化されたブルーレイを Mac で再生するには
 
 市販の BD はほとんど暗号化されています。Enban には復号の機能も鍵も入っていないので、[MakeMKV](https://www.makemkv.com/) に付属しているライブラリに任せます。
 

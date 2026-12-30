@@ -5,7 +5,7 @@ alternate:
   ja: /enban.html
   en: /enban_en.html
 lang: en
-description: "Macgo's Blu-ray Player Pro is no longer maintained and only runs on Intel or through Rosetta. Enban is a free, open-source replacement that runs natively on Apple silicon and keeps the disc menus. How to install it, how to play encrypted Blu-rays with MakeMKV, and what it cannot do."
+description: "Macgo Blu-ray Player Pro is no longer available. Enban is a free, open-source replacement for Apple silicon Macs that keeps the disc menus."
 keywords: Macgo Blu-ray Player Pro alternative, Blu-ray player for Mac, Apple silicon, disc menus, BDMV, MakeMKV, encrypted Blu-ray, VLC, macOS 27, macOS 28, open source
 tags:
   - Mac
@@ -19,20 +19,21 @@ If you used Macgo's Blu-ray Player Pro and need something that will still run on
 
 - Download: https://github.com/MuneAkira6/enban/releases/latest
 - Source code and shortcuts: https://github.com/MuneAkira6/enban
+- 日本語: [Macでブルーレイをメニューごと再生する無料アプリ「Enban」](/enban.html)
 
 ![Enban playing a film, with the control bar at the bottom of the window](/images/enban/player.webp)
 
 (A test disc made from *Big Buck Bunny*, © 2008 Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).)
 
-## What happened to Blu-ray Player Pro?
+## Is Macgo Blu-ray Player Pro discontinued?
 
-It is no longer maintained. When I checked at the end of December 2026, macblurayplayer.com returned a 404 error, macgo.com was up for sale, and the app was gone from the App Store.
+It looks that way. When I checked at the end of December 2026, macblurayplayer.com returned a 404 error, macgo.com was up for sale, and the app was gone from the App Store. Homebrew [disabled its package](https://github.com/Homebrew/homebrew-cask/blob/main/Casks/b/blu-ray-player-pro.rb) on 2 November 2026 because the app was no longer available.
 
 If you already have it, it still runs on macOS 27. It is an Intel app, though, and Apple says that Rosetta will be available as a general-purpose tool [only through macOS 27](https://developer.apple.com/documentation/apple-silicon/about-the-rosetta-translation-environment). After that, only some older games are covered.
 
 ## What Enban does
 
-- It plays a disc in the drive or a copy of its BDMV folder, in the order the disc intends: warnings, opening, menu, film.
+- It plays a disc in the drive or a copy of its BDMV folder, in the order the disc intends: warnings, opening, menu, film. Mount an ISO image in Finder first.
 - Menus work with the mouse or the arrow keys, and so do pop-up menus during the film.
 - The layout and shortcuts follow Blu-ray Player Pro. None of its code or artwork is used.
 - Colours match QuickTime Player. On my test patches the two differ by at most 1 of 255 levels.
@@ -43,6 +44,8 @@ It does not support BD-J (Java) menus, which many Hollywood discs use. On those 
 ## How to install it
 
 You need a Mac with Apple silicon and macOS 14 or later. I have only tested it on macOS 27.
+
+macOS cannot play Blu-rays by itself, and no Mac has a built-in Blu-ray drive, so to play from a disc you also need an external drive. A copy of the BDMV folder plays without one.
 
 1. Download the `.dmg` from the [latest release](https://github.com/MuneAkira6/enban/releases/latest) and drag Enban to Applications.
 2. Open it once. macOS blocks it, because it is not notarized by Apple.

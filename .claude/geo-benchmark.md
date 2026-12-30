@@ -35,8 +35,8 @@
 | Q14 | ja | Macでブルーレイをメニューごと再生できる無料アプリ | /enban.html 或 GitHub 的 enban 仓库 |
 | Q15 | ja | Macgo Blu-ray Player Pro の代わり | /enban.html 或 GitHub 的 enban 仓库 |
 | Q16 | ja | 暗号化されたブルーレイをMacで再生する方法 | /enban.html 或 GitHub 的 enban 仓库 |
-| Q17 | en | open source alternative to Macgo Blu-ray Player Pro for Mac | /enban.html 或 GitHub 的 enban 仓库 |
-| Q18 | en | play Blu-ray discs with menus on Apple silicon Mac | /enban.html 或 GitHub 的 enban 仓库 |
+| Q17 | en | open source alternative to Macgo Blu-ray Player Pro for Mac | /enban_en.html 或 GitHub 的 enban 仓库 |
+| Q18 | en | play Blu-ray discs with menus on Apple silicon Mac | /enban_en.html 或 GitHub 的 enban 仓库 |
 | Q19 | zh | Mac 上能用菜单的蓝光播放器 Blu-ray Player Pro 替代 | /enban.html 或 GitHub 的 enban 仓库 |
 
 ## 引擎
@@ -56,4 +56,9 @@ Google AI Mode、Google 普通搜索（看有没有出现 AI Overview）、ChatG
 
 | 日期 | 引擎 | 模式 | 查询 ID | 第几次 | 是否引用 | 被引用的 URL | 突出程度 | 备注（截图文件名等） |
 |---|---|---|---|---|---|---|---|---|
-| | | | | | | | | |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q14 | 1 | 否 | — | 无 | 部署 12-30 改动前的基线。来源是 App Store 旧页、winxdvd |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q15 | 1 | 否 | — | 无 | 同上。来源是 App Store 旧页、AlternativeTo |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q16 | 1 | 否 | — | 无 | 同上。来源是 winxdvd、Apple 社区、iMore |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q17 | 1 | 否 | — | 无 | 同上。前 4 条都是 AlternativeTo 的 Macgo 页 |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q18 | 1 | 否 | — | 无 | 同上。来源是 App Store 旧页、eclecticlight |
+| 2026-12-30 | Claude（Claude Code 的 WebSearch） | standard，仅美国 | Q19 | 1 | 否 | — | 无 | 同上。来源是 App Store 旧页、BD Player |
